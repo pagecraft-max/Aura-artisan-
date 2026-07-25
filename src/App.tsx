@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
+import { HashRouter, Routes, Route, useLocation } from 'react-router-dom';
 import { ShopProvider } from './context/ShopContext';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
@@ -32,7 +32,7 @@ const ScrollToTopOnRoute = () => {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <ShopProvider>
         <ScrollToTopOnRoute />
         <ScrollProgress />
@@ -65,6 +65,6 @@ export default function App() {
           <ToastContainer />
         </div>
       </ShopProvider>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
